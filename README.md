@@ -1,0 +1,1 @@
+# Explorando-IAs-Generativas-no-Desafio-Natty-or-Not
